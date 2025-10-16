@@ -9,7 +9,7 @@ function funcB(n1, n2){
   return n1 + n2
 }
 
-Media.exports = {
+module.exports = {
   data,
   funcA,
   funcB
